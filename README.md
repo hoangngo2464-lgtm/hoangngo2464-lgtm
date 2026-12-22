@@ -1,121 +1,218 @@
-# Xin chào! Mình là Hoàng 👋
+<!-- ================= HEADER ================= -->
 
-### Embedded Firmware | IoT | Edge AI
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=NGO%20BINH%20HOANG&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Embedded%20Firmware%20%7C%20IoT%20%7C%20Edge%20AI&descAlignY=59&descSize=17" width="100%" alt="Hoang - Embedded Firmware, IoT and Edge AI"/>
+</p>
 
-Mình là sinh viên ngành **Điện tử – Tin học Công nghiệp**, Trường Đại học Giao thông Vận tải – Phân hiệu tại TP. Hồ Chí Minh.
+<p align="center">
+  <a href="https://github.com/hoangngo2464-lgtm">
+    <img src="https://img.shields.io/badge/GitHub-hoangngo2464--lgtm-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Embedded%20Systems-007ACC?style=for-the-badge" alt="Embedded Systems"/>
+  <img src="https://img.shields.io/badge/Interest-IoT%20%26%20Edge%20AI-00A98F?style=for-the-badge" alt="IoT and Edge AI"/>
+</p>
 
-Mình quan tâm đến lĩnh vực **Embedded Systems, Firmware Development, IoT và Edge AI**. Mình yêu thích việc kết hợp phần cứng, lập trình vi điều khiển, cảm biến và các thuật toán xử lý dữ liệu để xây dựng những hệ thống có tính ứng dụng thực tế.
+<h2 align="center">👋 Xin chào! Mình là Hoàng</h2>
 
-Hiện tại, mình đang tìm kiếm cơ hội **Thực tập sinh Embedded Firmware / Embedded Systems / IoT** để học hỏi và phát triển kỹ năng chuyên môn trong môi trường kỹ thuật thực tế.
+<p align="center">
+  Sinh viên ngành <b>Điện tử – Tin học Công nghiệp</b><br/>
+  Trường Đại học Giao thông Vận tải – Phân hiệu tại TP. Hồ Chí Minh
+</p>
+
+<p align="center">
+  Mình yêu thích phát triển hệ thống nhúng, lập trình vi điều khiển và các ứng dụng IoT.<br/>
+  Đặc biệt quan tâm đến việc triển khai Machine Learning trực tiếp trên thiết bị nhúng (Edge AI).
+</p>
+
+<p align="center">
+  🎯 <b>Đang tìm kiếm cơ hội thực tập:</b><br/>
+  Embedded Firmware | Embedded Systems | IoT
+</p>
 
 ---
 
-## 🚀 Dự án nổi bật | Featured Projects
+## 🧭 About Me
 
-### 1. DriveGuard-AI – Giám sát và phát hiện bất thường động cơ
+- 🔧 Phát triển Firmware trên STM32, ESP32 và Arduino.
+- 🔌 Làm việc với các giao thức UART, I2C, SPI, I2S và USB CDC.
+- 🌐 Xây dựng hệ thống IoT, giao tiếp thiết bị và Backend.
+- 🧠 Tìm hiểu Machine Learning, TinyML và triển khai mô hình trên MCU.
+- 🛠️ Yêu thích thiết kế mạch, debug phần cứng và tối ưu hệ thống.
 
-[📂 Xem mã nguồn trên GitHub](https://github.com/hoangngo2464-lgtm/Electric-Motor-Anomaly-Detection-on-STM32)
+---
 
-Hệ thống giám sát hoạt động động cơ và phát hiện bất thường bằng Machine Learning, sử dụng vi điều khiển STM32 kết hợp với Python.
+## 🚀 Featured Projects
 
-- Phát triển firmware STM32 để thu thập dữ liệu điện áp, dòng điện, công suất và tốc độ động cơ (RPM).
-- Giao tiếp với cảm biến INA219 qua giao thức I2C.
-- Sử dụng Timer và Encoder để đo tốc độ động cơ.
-- Truyền dữ liệu từ STM32 lên máy tính thông qua USB CDC.
-- Xây dựng pipeline xử lý dữ liệu và phát hiện bất thường bằng thuật toán Isolation Forest.
-- Kết hợp Sliding Window và Finite State Machine (FSM) để xử lý trạng thái hệ thống.
+<p align="center">
+  <b>Một số dự án tiêu biểu mình đã thực hiện</b>
+</p>
 
-**Kết quả đánh giá được báo cáo:**
-- F1-score: 99,8%.
-- Thời gian suy luận mô hình: khoảng 6,7 ms/mẫu.
+### ⚙️ 01. DriveGuard-AI
+**Smart Motor Monitoring & Anomaly Detection**
 
-**Công nghệ:** STM32, Embedded C, STM32 HAL, INA219, I2C, USB CDC, Python, Isolation Forest.
+<a href="https://github.com/hoangngo2464-lgtm/Electric-Motor-Anomaly-Detection-on-STM32">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github" alt="View DriveGuard-AI"/>
+</a>
 
-### 2. BECA – Hệ thống giám sát hồ cá thông minh (IoT)
+Hệ thống giám sát động cơ và phát hiện bất thường bằng Machine Learning, kết hợp STM32 và Python.
 
-[📂 GitHub Repository](https://github.com/hoangngo2464-lgtm/IOT--Smart-Aquarium-IoT-System) | [🌐 Live Demo](https://hoangngo2464-lgtm.github.io/IOT--Smart-Aquarium-IoT-System/)
+**Các chức năng chính:**
+- Thu thập điện áp, dòng điện, công suất và tốc độ động cơ.
+- Đọc cảm biến INA219 qua giao tiếp I2C.
+- Đo RPM bằng Timer và Encoder.
+- Truyền dữ liệu lên máy tính qua USB CDC.
+- Phát hiện bất thường bằng thuật toán Isolation Forest.
+- Xử lý trạng thái và cảnh báo bằng Finite State Machine (FSM).
 
-Hệ thống IoT sử dụng ESP32 để giám sát chất lượng nước và điều khiển các thiết bị trong hồ cá. Dự án phát triển theo hướng hệ thống hoàn chỉnh, bao gồm Firmware, Backend, Web Dashboard và Mobile App.
+<p align="center">
+  <img src="https://img.shields.io/badge/F1--Score-99.8%25-success?style=flat-square" alt="F1 Score"/>
+  <img src="https://img.shields.io/badge/Inference-6.7%20ms-blue?style=flat-square" alt="Inference time"/>
+</p>
 
-- Lập trình ESP32 để đọc dữ liệu cảm biến TDS, độ đục và điều khiển thiết bị.
-- Hiển thị thông tin thông qua màn hình LCD giao tiếp I2C.
-- Xây dựng giao tiếp hai chiều giữa ESP32 và Server bằng WebSocket.
-- Phát triển Backend sử dụng Node.js, Express và cơ sở dữ liệu SQLite.
-- Xây dựng giao diện Web Dashboard và ứng dụng Flutter.
-- Tích hợp chức năng cập nhật Firmware OTA qua GitHub.
+**Tech Stack**
 
-**Công nghệ:** ESP32, Arduino/C++, Node.js, Express, WebSocket, SQLite, Flutter, OTA.
+`STM32` `Embedded C` `STM32 HAL` `INA219` `I2C` `USB CDC` `Python` `Isolation Forest`
 
-### 3. Vietnamese Voice Recognition – Điều khiển thiết bị bằng giọng nói với TinyML
+---
 
-[📂 Xem mã nguồn trên GitHub](https://github.com/hoangngo2464-lgtm/tinyml-vietnamese-voice-recognition)
+### 🐠 02. BECA – Smart Aquarium IoT System
 
-Dự án nhận dạng một số câu lệnh tiếng Việt ngoại tuyến (Offline Voice Command Recognition) và điều khiển LED trực tiếp trên ESP32, không cần kết nối Internet để nhận dạng.
+**Hệ thống giám sát và quản lý hồ cá thông minh**
 
-- Thu âm bằng microphone INMP441 thông qua giao tiếp I2S.
-- Tiền xử lý tín hiệu âm thanh và trích xuất đặc trưng MFCC.
-- Huấn luyện mô hình CNN bằng Edge Impulse.
+<a href="https://github.com/hoangngo2464-lgtm/IOT--Smart-Aquarium-IoT-System">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github" alt="View BECA"/>
+</a>
+<a href="https://hoangngo2464-lgtm.github.io/IOT--Smart-Aquarium-IoT-System/">
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-Website-2E8B57?style=for-the-badge&logo=googlechrome" alt="Live Demo"/>
+</a>
+
+Dự án IoT sử dụng ESP32 để giám sát chất lượng nước và điều khiển thiết bị. Hệ thống được phát triển theo mô hình kết nối giữa Firmware, Backend, Web Dashboard và Mobile App.
+
+**Các chức năng chính:**
+- Giám sát chỉ số TDS và độ đục của nước.
+- Điều khiển máy bơm, đèn và các thiết bị ngoại vi.
+- Giao tiếp ESP32 – Server bằng WebSocket.
+- Xây dựng Backend bằng Node.js và Express.
+- Lưu trữ dữ liệu với SQLite.
+- Phát triển giao diện Web và ứng dụng Flutter.
+- Hỗ trợ cập nhật Firmware OTA.
+
+**Tech Stack**
+
+`ESP32` `C++` `Node.js` `Express` `WebSocket` `SQLite` `Flutter` `OTA`
+
+---
+
+### 🎙️ 03. Vietnamese Voice Recognition – TinyML
+
+**Điều khiển thiết bị bằng giọng nói tiếng Việt ngoại tuyến**
+
+<a href="https://github.com/hoangngo2464-lgtm/tinyml-vietnamese-voice-recognition">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github" alt="View TinyML project"/>
+</a>
+
+Hệ thống nhận dạng câu lệnh tiếng Việt để điều khiển LED trực tiếp trên ESP32, không cần Internet trong quá trình nhận dạng.
+
+**Các chức năng chính:**
+- Thu âm bằng microphone INMP441 qua I2S.
+- Tiền xử lý tín hiệu âm thanh và trích xuất MFCC.
+- Huấn luyện mô hình CNN trên Edge Impulse.
 - Phân loại 4 nhóm: `ON_LIGHT`, `OFF_LIGHT`, `UNKNOWN`, `NOISE`.
-- Triển khai mô hình trên ESP32 bằng TensorFlow Lite for Microcontrollers.
+- Triển khai mô hình bằng TensorFlow Lite Micro.
 
-**Kết quả đánh giá được báo cáo:**
-- Validation accuracy: 91,2%.
-- Test accuracy: 87,2%.
-- Weighted F1-score: 0,92.
-- Thời gian suy luận: khoảng 110 ms.
-- Peak RAM: 20,8 KB | Flash: 38 KB.
+<p align="center">
+  <img src="https://img.shields.io/badge/Test%20Accuracy-87.2%25-blue?style=flat-square" alt="Test Accuracy"/>
+  <img src="https://img.shields.io/badge/Weighted%20F1--Score-0.92-success?style=flat-square" alt="Weighted F1 Score"/>
+  <img src="https://img.shields.io/badge/Inference-110%20ms-orange?style=flat-square" alt="Inference"/>
+</p>
 
-**Công nghệ:** ESP32, INMP441, I2S, MFCC, CNN, Edge Impulse, TensorFlow Lite Micro.
+**Tech Stack**
+
+`ESP32` `INMP441` `I2S` `MFCC` `CNN` `Edge Impulse` `TensorFlow Lite Micro`
 
 ---
 
-## 🧰 Kỹ năng kỹ thuật | Technical Skills
+## 🧰 Technical Skills
 
-| Nhóm kỹ năng | Công nghệ / Kiến thức |
+### 💻 Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+### 🔌 Embedded & Microcontrollers
+<p>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+</p>
+
+### 📡 Communication Protocols
+
+`UART` `I2C` `SPI` `I2S` `USB CDC` `MQTT` `WebSocket`
+
+### 🧠 AI & Machine Learning
+
+`CNN` `MFCC` `Isolation Forest` `Edge Impulse` `TensorFlow Lite Micro`
+
+### 🌐 IoT & Backend
+
+`Node.js` `Express` `SQLite` `Flutter` `OTA`
+
+### 🛠️ Development Tools
+
+`STM32CubeIDE` `Arduino IDE` `Proteus` `Altium Designer` `Git` `GitHub`
+
+---
+
+## 📚 Other Projects
+
+| Dự án | Nội dung |
 |---|---|
-| Ngôn ngữ lập trình | C, C++, Python |
-| Vi điều khiển | STM32, ESP32, Arduino |
-| Giao tiếp ngoại vi | UART, I2C, SPI, I2S, USB CDC |
-| Embedded Systems | GPIO, ADC, PWM, Timer, Sensor Interfacing |
-| Edge AI / TinyML | CNN, MFCC, Isolation Forest, Edge Impulse, TensorFlow Lite Micro |
-| IoT & Backend | MQTT, WebSocket, Node.js, Express, SQLite, OTA |
-| Công cụ phát triển | STM32CubeIDE, Arduino IDE, Proteus, Altium Designer, Git, GitHub |
+| 🧵 [RTOS Practice](https://github.com/hoangngo2464-lgtm/ROTS) | Thực hành FreeRTOS, Task Scheduling và Mutex |
+| 🤖 [Line Following Robot](https://github.com/hoangngo2464-lgtm/dolineweb) | Robot dò line, tránh vật cản, PID và Kalman Filter |
 
 ---
 
-## 📚 Các dự án và nghiên cứu khác | Other Projects
+## 📊 GitHub Statistics
 
-**RTOS Practice – Thực hành hệ điều hành thời gian thực**
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hoangngo2464-lgtm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoangngo2464-lgtm&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
 
-- Tìm hiểu và thực hành lập trình đa nhiệm với FreeRTOS.
-- Thực hành Task Scheduling và đồng bộ tài nguyên bằng Mutex.
-- Mô phỏng các ứng dụng nhúng bằng Proteus.
-
-[GitHub Repository](https://github.com/hoangngo2464-lgtm/ROTS)
-
-**Line Following & Obstacle Avoidance Robot**
-
-- Phát triển robot dò line và tránh vật cản sử dụng Arduino.
-- Tìm hiểu ứng dụng PID Control và Kalman Filter trong điều khiển robot.
-
-[GitHub Repository](https://github.com/hoangngo2464-lgtm/dolineweb)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hoangngo2464-lgtm&theme=tokyonight&hide_border=true" alt="GitHub streak statistics"/>
+</p>
 
 ---
 
-## 🎯 Định hướng nghề nghiệp | Career Interests
+## 🎯 Career Interests
 
 Mình mong muốn phát triển chuyên sâu trong các lĩnh vực:
 
-- Embedded Firmware Development.
-- STM32 / ESP32 Microcontroller Programming.
-- IoT Hardware & Firmware Integration.
-- Edge AI và TinyML trên vi điều khiển.
-- Embedded System Testing & Debugging.
+- Embedded Firmware Development
+- STM32 / ESP32 Microcontroller Programming
+- IoT Hardware & Firmware Integration
+- Edge AI & TinyML on Microcontrollers
+- Embedded System Testing & Debugging
 
 ---
 
-## 📫 Liên hệ | Contact
+## 📫 Connect With Me
 
-- **GitHub:** [hoangngo2464-lgtm](https://github.com/hoangngo2464-lgtm)
+<p align="center">
+  <a href="https://github.com/hoangngo2464-lgtm">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-*Cảm ơn bạn đã ghé thăm GitHub của mình! Mình luôn sẵn sàng học hỏi, chia sẻ kiến thức và tham gia phát triển các dự án kỹ thuật thực tế.*
+<p align="center">
+  <i>Cảm ơn bạn đã ghé thăm GitHub của mình! 🚀</i><br/>
+  <i>Always learning, building and improving.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer"/>
+</p>
